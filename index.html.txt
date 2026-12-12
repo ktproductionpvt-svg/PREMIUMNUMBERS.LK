@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Premium Numbers.LK – Exclusive VIP & premium mobile numbers for sale in Sri Lanka. Silver, Gold and Platinum number collections.">
+<meta name="keywords" content="VIP numbers Sri Lanka, premium numbers, gold numbers, platinum numbers, memorable numbers">
+<title>Premium Numbers.LK | VIP & Premium Mobile Numbers Sri Lanka</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-icon">P</span>
+      <span class="logo-text">Premium <span class="logo-accent">Numbers</span><small>.LK</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#numbers" class="nav-link">All Numbers</a>
+      <a href="#categories" class="nav-link">Premium</a>
+      <a href="#categories" class="nav-link">Gold</a>
+      <a href="#categories" class="nav-link">Platinum</a>
+      <a href="#about" class="nav-link">About Us</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="https://wa.me/94703333392" target="_blank" rel="noopener" class="btn btn-wa nav-wa">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+  <div class="container hero-inner">
+    <p class="hero-eyebrow">Eppawala, Sri Lanka &bull; Since 2026</p>
+    <h1 class="hero-title">FIND YOUR PERFECT <span class="text-red">VIP NUMBER</span></h1>
+    <p class="hero-sub">Your Number. Your Identity. Your Premium Lifestyle.</p>
+    <p class="hero-desc">Discover exclusive VIP mobile numbers that make your personal identity and business stand out.</p>
+    <div class="hero-actions">
+      <a href="#numbers" class="btn btn-red">Explore VIP Numbers</a>
+      <a href="https://wa.me/94703333392?text=Hi!%20I%20am%20interested%20in%20your%20VIP%20numbers." target="_blank" rel="noopener" class="btn btn-outline">Contact on WhatsApp</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label">Curated Numbers</span></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">Exclusive Tiers</span></div>
+      <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Booking Support</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true"></div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">Collections</p>
+      <h2 class="section-title">Choose Your <span class="text-red">Tier</span></h2>
+      <p class="section-sub">From elegant Silver to ultra-exclusive Platinum — every number is handpicked for memorability and prestige.</p>
+    </div>
+    <div class="category-grid">
+      <article class="category-card tier-premium" data-goto="#numbers" data-tier="Silver">
+        <span class="tier-badge badge-silver">Silver</span>
+        <h3>PREMIUM NUMBERS</h3>
+        <p>Beautiful repeating patterns and balanced digits — the perfect entry into VIP numbers.</p>
+        <div class="tier-meta"><span class="tier-price">LKR 5,000 – 100,000</span><span class="tier-count" data-tier-count="Silver"></span></div>
+        <button class="btn btn-tier" type="button">Explore Numbers</button>
+      </article>
+      <article class="category-card tier-gold featured" data-goto="#numbers" data-tier="Gold">
+        <span class="tier-ribbon">Most Popular</span>
+        <span class="tier-badge badge-gold">Gold</span>
+        <h3>GOLD NUMBERS</h3>
+        <p>Prestigious golden combinations with powerful repeated digits and mirror patterns.</p>
+        <div class="tier-meta"><span class="tier-price">LKR 100,000 – 500,000</span><span class="tier-count" data-tier-count="Gold"></span></div>
+        <button class="btn btn-tier" type="button">Explore Numbers</button>
+      </article>
+      <article class="category-card tier-platinum" data-goto="#numbers" data-tier="Platinum">
+        <span class="tier-badge badge-platinum">Platinum</span>
+        <h3>PLATINUM NUMBERS</h3>
+        <p>Ultra-rare masterpieces — the crown jewels of any phone book. Maximum exclusivity.</p>
+        <div class="tier-meta"><span class="tier-price">LKR 500,000 – 2,000,000</span><span class="tier-count" data-tier-count="Platinum"></span></div>
+        <button class="btn btn-tier" type="button">Explore Numbers</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LISTINGS ================= -->
+<section class="section section-dark" id="numbers">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">Marketplace</p>
+      <h2 class="section-title">VIP <span class="text-red">Number Listings</span></h2>
+      <p class="section-sub">Sample showcase of premium patterns. New numbers are added regularly — message us on WhatsApp for the latest inventory.</p>
+    </div>
+
+    <!-- Filter / search bar -->
+    <div class="filter-bar" role="search">
+      <div class="filter-row">
+        <div class="filter-search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="text" id="searchInput" placeholder="Search number, e.g. 777, 123, 800…" aria-label="Search numbers">
+        </div>
+        <div class="filter-selects">
+          <select id="sortSelect" aria-label="Sort by price">
+            <option value="default">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+          <label class="chk"><input type="checkbox" id="availableOnly"> Available only</label>
+        </div>
+      </div>
+      <div class="filter-row filter-row-2">
+        <div class="tier-chips" id="tierChips" role="group" aria-label="Filter by tier">
+          <button class="chip active" data-tier="all" type="button">All</button>
+          <button class="chip chip-silver" data-tier="Silver" type="button">Silver</button>
+          <button class="chip chip-gold" data-tier="Gold" type="button">Gold</button>
+          <button class="chip chip-platinum" data-tier="Platinum" type="button">Platinum</button>
+        </div>
+        <div class="price-range">
+          <input type="number" id="minPrice" placeholder="Min LKR" min="0" aria-label="Minimum price">
+          <span>–</span>
+          <input type="number" id="maxPrice" placeholder="Max LKR" min="0" aria-label="Maximum price">
+        </div>
+      </div>
+    </div>
+
+    <p class="results-count" id="resultsCount" aria-live="polite"></p>
+    <div class="cards-grid" id="cardsGrid"></div>
+    <p class="empty-state" id="emptyState" hidden>No numbers match your search. Try clearing the filters or ask us on WhatsApp — we may have what you are looking for.</p>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">Why Us</p>
+      <h2 class="section-title">The Premium <span class="text-red">Difference</span></h2>
+    </div>
+    <div class="features-grid">
+      <article class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Genuine Premium Numbers</h3>
+        <p>Every number is verified and sourced through legitimate channels — no duplicates, no surprises.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Trusted Customer Service</h3>
+        <p>A dedicated team that guides you from selection to activation, with honest advice at every step.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Competitive Prices</h3>
+        <p>Fair, transparent LKR pricing across all tiers — with value matched to the rarity of each pattern.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Fast Booking Assistance</h3>
+        <p>Reserve your chosen number in minutes through WhatsApp — quick, simple and secure.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW TO BOOK ================= -->
+<section class="section section-dark" id="booking">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">Simple Process</p>
+      <h2 class="section-title">How to <span class="text-red">Book</span></h2>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card">
+        <span class="step-num">01</span>
+        <h3>Choose Your Number</h3>
+        <p>Browse our Silver, Gold and Platinum collections and pick the pattern that speaks to you.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-num">02</span>
+        <h3>Contact Us</h3>
+        <p>Send your preferred number through WhatsApp — we reply fast with availability and pricing.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-num">03</span>
+        <h3>Reserve Your Number</h3>
+        <p>Contact our team to complete the booking process and secure your VIP identity.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container about-inner">
+    <div class="about-text">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">About <span class="text-red">Premium Numbers.LK</span></h2>
+      <p>Premium Numbers.LK provides exclusive VIP and memorable mobile numbers for individuals, professionals and businesses in Sri Lanka. Our goal is to help customers find a number that reflects their identity and creates a lasting impression.</p>
+      <div class="about-points">
+        <div class="about-point"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Based in Eppawala, Sri Lanka</div>
+        <div class="about-point"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Direct line: 070 33333 92</div>
+        <div class="about-point"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp-first service</div>
+      </div>
+    </div>
+    <div class="about-visual" aria-hidden="true">
+      <div class="about-glow"></div>
+      <div class="about-card">
+        <span class="about-card-label">Signature Tier</span>
+        <span class="about-card-number">077&thinsp;777&thinsp;7123</span>
+        <span class="about-card-tier">Platinum Collection</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section section-dark" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">Get In Touch</p>
+      <h2 class="section-title">Contact <span class="text-red">Premium Numbers.LK</span></h2>
+    </div>
+    <div class="contact-card">
+      <div class="contact-item">
+        <span class="contact-label">Business Name</span>
+        <span class="contact-value">Premium Numbers.LK</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Location</span>
+        <span class="contact-value">Eppawala, Sri Lanka</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Call / WhatsApp</span>
+        <span class="contact-value">070 33333 92</span>
+      </div>
+      <div class="contact-actions">
+        <a href="tel:+94703333392" class="btn btn-red">Call Now</a>
+        <a href="https://wa.me/94703333392" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        <span class="logo-icon">P</span>
+        <span class="logo-text">Premium <span class="logo-accent">Numbers</span><small>.LK</small></span>
+      </a>
+      <p>Sri Lanka's destination for VIP, Gold and Platinum mobile numbers. Your number is your identity — make it unforgettable.</p>
+      <div class="socials">
+        <a href="https://wa.me/94703333392" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.93.26-1.56 1.6-1.56h1.6V3.3c-.28-.04-1.24-.12-2.36-.12-2.34 0-3.94 1.43-3.94 4.06v2.56H8v3.2h2.4v8h3.1z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+    <nav class="footer-col" aria-label="Quick links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#numbers">All Numbers</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#booking">How to Book</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav class="footer-col" aria-label="Categories">
+      <h4>Categories</h4>
+      <a href="#numbers">Premium Numbers</a>
+      <a href="#numbers">Gold Numbers</a>
+      <a href="#numbers">Platinum Numbers</a>
+    </nav>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Eppawala, Sri Lanka</p>
+      <a href="tel:+94703333392">Call: 070 33333 92</a>
+      <a href="https://wa.me/94703333392" target="_blank" rel="noopener">WhatsApp: 070 33333 92</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Premium Numbers.LK — All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- ================= NUMBER DETAILS MODAL ================= -->
+<div class="modal" id="numberModal" role="dialog" aria-modal="true" aria-labelledby="modalNumber" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-card" id="modalCard">
+    <button class="modal-close" data-close-modal aria-label="Close details">&times;</button>
+    <span class="tier-badge" id="modalTierBadge"></span>
+    <span class="modal-label">VIP Mobile Number</span>
+    <h3 class="modal-number" id="modalNumber"></h3>
+    <p class="modal-desc" id="modalDesc"></p>
+    <div class="modal-meta">
+      <div><span>Category</span><strong id="modalTier"></strong></div>
+      <div><span>Price</span><strong id="modalPrice"></strong></div>
+      <div><span>Status</span><strong id="modalStatus"></strong></div>
+    </div>
+    <div class="modal-actions">
+      <a href="#" id="modalWa" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp Inquiry</a>
+      <a href="tel:+94703333392" class="btn btn-outline">Call Now</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
